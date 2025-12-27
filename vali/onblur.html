@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Enter your name:
+    <input type="text" onblur="myfunction(this)"onfocus="myfunntion1(this)">
+ 
+    <p>When you leave the input field, a function is triggered which transforms the input text to upper case</p>
+    <script>
+        function myfunction(input){
+            input.value=input.value.toUpperCase();
+            input.style.background="blue";
+        }
+        function myfunction(x){
+            x.style.background="yellow";
+            x.value=x.value.toLowerCase();
+        }
+    </script>
+</body>
+</html>
